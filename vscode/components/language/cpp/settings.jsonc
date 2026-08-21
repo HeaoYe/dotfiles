@@ -1,0 +1,13 @@
+{
+    // cmake
+    "cmake.modifyLists.addNewSourceFiles": "no",
+    "cmake.modifyLists.removeDeletedSourceFiles": "no",
+    "cmake.exportCompileCommandsFile": true,
+
+    // clangd
+    "clangd.checkUpdates": true,
+    "clangd.arguments": [
+        "--background-index",
+        "--header-insertion=never"
+    ]
+}
