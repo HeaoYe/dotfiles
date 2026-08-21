@@ -1,0 +1,6 @@
+{
+    // Display
+    "editor.fontSize": 15,
+    "editor.lineHeight": 24,
+    "terminal.integrated.fontSize": 14
+}
