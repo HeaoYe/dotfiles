@@ -1,0 +1,2 @@
+monokai.theme-monokai-pro-vscode
+usernamehw.errorlens

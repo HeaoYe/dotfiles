@@ -1,0 +1,108 @@
+{
+    // Font
+    "editor.fontFamily": "Maple Mono NF CN",
+    "editor.fontLigatures": true,
+
+    // Files & Whitespace
+    "files.autoSave": "afterDelay",
+    "files.autoGuessEncoding": true,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+    "editor.trimAutoWhitespace": true,
+
+    // Editor Interaction
+    "editor.mouseWheelZoom": true,
+    "editor.smoothScrolling": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "smooth",
+
+    // Editor Visuals
+    "editor.wordWrap": "off",
+    "editor.renderWhitespace": "selection",
+    "editor.minimap.enabled": true,
+    "editor.minimap.size": "fit",
+    "editor.stickyScroll.enabled": true,
+    "editor.guides.indentation": true,
+    "editor.guides.highlightActiveIndentation": true,
+    "editor.guides.bracketPairs": true,
+    "editor.unicodeHighlight.nonBasicASCII": false,
+
+    // Navigation & Folding
+    "breadcrumbs.enabled": true,
+    "editor.folding": true,
+    "editor.foldingHighlight": true,
+    "editor.showFoldingControls": "mouseover",
+
+    // Suggestions & Assistance
+    "editor.quickSuggestions": {
+        "other": "offWhenInlineCompletions",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.suggestSelection": "first",
+    "editor.acceptSuggestionOnEnter": "smart",
+    "editor.snippetSuggestions": "inline",
+    "editor.hover.enabled": "on",
+    "editor.parameterHints.enabled": true,
+    "editor.parameterHints.cycle": true,
+
+    // Tabs
+    "workbench.editor.enablePreview": true,
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "workbench.editor.pinnedTabSizing": "normal",
+    "workbench.editor.wrapTabs": true,
+
+    // Explorer
+    "explorer.compactFolders": false,
+    "explorer.autoReveal": true,
+    "explorer.confirmDelete": true,
+    "explorer.confirmDragAndDrop": true,
+
+    // Search
+    "search.useIgnoreFiles": true,
+    "search.smartCase": true,
+
+    // Git
+    "git.autofetch": true,
+    "git.confirmSync": true,
+
+    // Diff
+    "diffEditor.ignoreTrimWhitespace": false,
+    "diffEditor.renderSideBySide": true,
+    "diffEditor.wordWrap": "off",
+
+    // Terminal
+    "terminal.integrated.fontFamily": "Maple Mono NF CN",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "terminal.integrated.smoothScrolling": true,
+    "terminal.integrated.cursorBlinking": false,
+    "terminal.integrated.cursorStyle": "block",
+    "terminal.integrated.initialHint": false,
+
+    // Themes
+    "workbench.colorTheme": "Monokai Pro",
+    "workbench.iconTheme": "Monokai Pro Icons",
+
+    // Debug
+    "debug.showBreakpointsInOverviewRuler": true,
+
+    // Workbench
+    "workbench.list.smoothScrolling": true,
+    "workbench.notifications.position": "top-right",
+    "workbench.commandPalette.preserveInput": true,
+    "workbench.tree.indent": 14,
+
+    // Window
+    "window.restoreWindows": "all",
+    "window.restoreFullscreen": true,
+    "window.newWindowProfile": "Default",
+
+    // Performance
+    "editor.largeFileOptimizations": true,
+
+    // Experimental
+    "workbench.experimental.modernUI": true
+
+    // AutoGen
+}
