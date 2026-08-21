@@ -1,0 +1,3 @@
+ngtystr.ppm-pgm-viewer-for-vscode
+mcrespo.veriv
+mechatroner.rainbow-csv
