@@ -103,6 +103,4 @@
 
     // Experimental
     "workbench.experimental.modernUI": true
-
-    // AutoGen
 }
