@@ -42,3 +42,5 @@ fc-match "Maple Mono NF CN"
 ```
 
 ## Configuration
+
+- [VS Code](./vscode/README.md)
