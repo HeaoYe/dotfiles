@@ -1,0 +1,5 @@
+{
+    "rust-analyzer.completion.autoimport.enable": false,
+    "rust-analyzer.completion.autoAwait.enable": false,
+    "rust-analyzer.completion.autoIter.enable": false
+}
