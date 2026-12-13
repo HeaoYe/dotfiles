@@ -1,0 +1,3 @@
+vmware.vscode-spring-boot
+redhat.vscode-yaml
+bradlc.vscode-tailwindcss

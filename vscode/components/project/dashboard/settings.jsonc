@@ -1,0 +1,9 @@
+{
+    "search.exclude": {
+        "**/.deploy": true,
+        "**/.gradle": true,
+        "**/backend/build": true,
+        "**/frontend/dist": true,
+        "**/frontend/node_modules": true
+    }
+}

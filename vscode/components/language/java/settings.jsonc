@@ -1,0 +1,8 @@
+{
+    "java.import.gradle.wrapper.enabled": true,
+    "java.configuration.updateBuildConfiguration": "interactive",
+
+    "[java]": {
+        "editor.formatOnSave": false
+    }
+}
